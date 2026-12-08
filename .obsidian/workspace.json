@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "拓展学习/08-AI技术杂记/17-压缩即智能.md",
+                "file": "个人研究/基于音素和音拍预测难度的日语词汇分层与百年历时演化研究/研究计划书.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "17-压缩即智能"
+              "title": "研究计划书"
             }
           }
         ],
@@ -154,7 +154,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "拓展学习/08-AI技术杂记/17-压缩即智能.md",
+                "file": "个人研究/基于音素和音拍预测难度的日语词汇分层与百年历时演化研究/研究计划书.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -221,8 +221,10 @@
   },
   "active": "0b65011101b582ef",
   "lastOpenFiles": [
-    "拓展学习/08-AI技术杂记/未命名 2.base",
     "拓展学习/08-AI技术杂记/17-压缩即智能.md",
+    "个人研究/基于音素和音拍预测难度的日语词汇分层与百年历时演化研究/研究计划书.md",
+    "个人研究/基于音素和音拍预测难度的日语词汇分层与百年历时演化研究",
+    "拓展学习/08-AI技术杂记/未命名 2.base",
     "拓展学习/08-AI技术杂记/未命名 1.base",
     "拓展学习/08-AI技术杂记/未命名.base",
     "拓展学习/08-AI技术杂记/20-【博客笔记】Linkpost Neural Networks Are Already Clean.md",
@@ -265,7 +267,6 @@
     "知识学习/02-语言学/未命名",
     "技术学习/15-从零构建",
     "个人研究",
-    "技术学习/13-深度学习入门-生成模型/未命名.base",
     "未命名.canvas"
   ]
 }
