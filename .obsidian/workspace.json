@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "个人研究/基于音素和音拍预测难度的日语词汇分层与百年历时演化研究/研究计划书.md",
+                "file": "个人研究/基于音素和音拍预测难度的日语词汇分层与百年历时演化研究/未命名.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "研究计划书"
+              "title": "未命名"
             }
           }
         ],
@@ -91,7 +91,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 290.5024719238281
+    "width": 290.5024719238281,
+    "collapsed": true
   },
   "right": {
     "id": "42c22cc28f006f8e",
@@ -154,7 +155,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "个人研究/基于音素和音拍预测难度的日语词汇分层与百年历时演化研究/研究计划书.md",
+                "file": "个人研究/基于音素和音拍预测难度的日语词汇分层与百年历时演化研究/未命名.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -198,7 +199,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -222,6 +224,7 @@
   "active": "d36fb785fda758e9",
   "lastOpenFiles": [
     "个人研究/基于音素和音拍预测难度的日语词汇分层与百年历时演化研究/研究计划书.md",
+    "个人研究/基于音素和音拍预测难度的日语词汇分层与百年历时演化研究/未命名.md",
     "拓展学习/08-AI技术杂记/17-压缩即智能.md",
     "个人研究/基于音素和音拍预测难度的日语词汇分层与百年历时演化研究",
     "拓展学习/08-AI技术杂记/未命名 2.base",
@@ -251,7 +254,6 @@
     "技术学习/13-深度学习入门-生成模型/学习目录.md",
     "拓展学习/08-AI技术杂记/10-贝叶斯公式、贝叶斯估计、最大后验估计、最大似然估计.md",
     "拓展学习/06-项目管理/00-信息收集.md",
-    "拓展学习/05-机器学习理论基础/00-资料与目录.md",
     "Clippings",
     "知识学习/01-信息论/信息论笔记目录.base",
     "拓展学习/01-深入理解计算机系统CSAP/attachments/Caches matter.png",
