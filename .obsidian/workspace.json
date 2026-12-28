@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "个人研究/基于音素和音拍预测难度的日语词汇分层与百年历时演化研究/研究计划书.md",
+                "file": "拓展学习/08-AI技术杂记/21-深入探索像ChatGPT这样的大语言模型 Andrej Karpathy.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -30,7 +30,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "研究计划书"
+              "title": "21-深入探索像ChatGPT这样的大语言模型 Andrej Karpathy"
             }
           }
         ],
@@ -226,6 +226,8 @@
   "active": "d36fb785fda758e9",
   "lastOpenFiles": [
     "拓展学习/08-AI技术杂记/20-【博客笔记】Linkpost Neural Networks Are Already Clean.md",
+    "拓展学习/08-AI技术杂记/21-深入探索像ChatGPT这样的大语言模型 Andrej Karpathy.md",
+    "拓展学习/08-AI技术杂记/19-DDPM速通.md",
     "个人研究/基于音素和音拍预测难度的日语词汇分层与百年历时演化研究/研究计划书.md",
     "个人研究/基于音素和音拍预测难度的日语词汇分层与百年历时演化研究/未命名.md",
     "拓展学习/08-AI技术杂记/17-压缩即智能.md",
@@ -237,7 +239,6 @@
     "拓展学习/08-AI技术杂记/VLM学习路径.md",
     "拓展学习/08-AI技术杂记/Harness Engineering.md",
     "拓展学习/08-AI技术杂记/08-笔记：近年AI应用技术串讲与优质文档分享.md",
-    "拓展学习/08-AI技术杂记/19-DDPM速通.md",
     "拓展学习/08-AI技术杂记/attachments/Pasted image 20260826143231.png",
     "拓展学习/08-AI技术杂记/14-AI 生图原理与里程碑论文解读｜从 VAE、GAN 到 Diffusion、自回归.md",
     "Clippings/A hierarchical teacher-student learning framework with adaptive cross-modal fusion for brain tumor segmentation.md",
@@ -255,7 +256,6 @@
     "技术学习/13-深度学习入门-生成模型/Jensen 不等式.md",
     "技术学习/13-深度学习入门-生成模型/学习目录.md",
     "拓展学习/08-AI技术杂记/10-贝叶斯公式、贝叶斯估计、最大后验估计、最大似然估计.md",
-    "拓展学习/06-项目管理/00-信息收集.md",
     "Clippings",
     "知识学习/01-信息论/信息论笔记目录.base",
     "拓展学习/01-深入理解计算机系统CSAP/attachments/Caches matter.png",
