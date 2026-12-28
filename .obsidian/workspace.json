@@ -13,10 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "个人研究/基于音素和音拍预测难度的日语词汇分层与百年历时演化研究/未命名.md",
+                "file": "个人研究/基于音素和音拍预测难度的日语词汇分层与百年历时演化研究/研究计划书.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -28,7 +30,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "未命名"
+              "title": "研究计划书"
             }
           }
         ],
@@ -155,7 +157,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "个人研究/基于音素和音拍预测难度的日语词汇分层与百年历时演化研究/未命名.md",
+                "file": "个人研究/基于音素和音拍预测难度的日语词汇分层与百年历时演化研究/研究计划书.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -223,6 +225,7 @@
   },
   "active": "d36fb785fda758e9",
   "lastOpenFiles": [
+    "拓展学习/08-AI技术杂记/20-【博客笔记】Linkpost Neural Networks Are Already Clean.md",
     "个人研究/基于音素和音拍预测难度的日语词汇分层与百年历时演化研究/研究计划书.md",
     "个人研究/基于音素和音拍预测难度的日语词汇分层与百年历时演化研究/未命名.md",
     "拓展学习/08-AI技术杂记/17-压缩即智能.md",
@@ -230,7 +233,6 @@
     "拓展学习/08-AI技术杂记/未命名 2.base",
     "拓展学习/08-AI技术杂记/未命名 1.base",
     "拓展学习/08-AI技术杂记/未命名.base",
-    "拓展学习/08-AI技术杂记/20-【博客笔记】Linkpost Neural Networks Are Already Clean.md",
     "拓展学习/08-AI技术杂记/16-Verbalizable Representations Form a Global Workspace in Language Models.md",
     "拓展学习/08-AI技术杂记/VLM学习路径.md",
     "拓展学习/08-AI技术杂记/Harness Engineering.md",
